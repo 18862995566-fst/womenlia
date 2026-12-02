@@ -1,0 +1,25 @@
+{
+  "name": "womenlia-couple-ledger",
+  "version": "1.0.0",
+  "description": "我们俩——双人情侣云端记账小网站",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "db:migrations:apply": "wrangler d1 migrations apply DB --remote",
+    "deploy": "npm run db:migrations:apply && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "DB": {
+        "description": "保存账本、成员、流水和心愿数据的 D1 数据库。"
+      },
+      "BUCKET": {
+        "description": "私密保存小票图片的 R2 存储桶。"
+      }
+    }
+  }
+}
