@@ -34,7 +34,8 @@ CREATE TABLE entries (
   amount_cents INTEGER NOT NULL,
   occurred_at TEXT NOT NULL,
   note TEXT NOT NULL DEFAULT '',
-  receipt_key TEXT,
+  receipt_data BLOB,
+  receipt_type TEXT,
   created_at TEXT NOT NULL,
   updated_at TEXT NOT NULL
 );

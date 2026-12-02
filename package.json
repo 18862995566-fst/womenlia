@@ -16,9 +16,6 @@
     "bindings": {
       "DB": {
         "description": "保存账本、成员、流水和心愿数据的 D1 数据库。"
-      },
-      "BUCKET": {
-        "description": "私密保存小票图片的 R2 存储桶。"
       }
     }
   }

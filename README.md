@@ -8,8 +8,7 @@
 
 点击按钮后登录 Cloudflare，确认项目名称并部署。Cloudflare 会自动创建并绑定：
 
-- D1 数据库：保存账本、成员、流水、预算与心愿
-- R2 存储桶：保存小票图片
+- D1 数据库：保存账本、成员、流水、预算、心愿及 1MB 以内的小票图片
 - Workers Builds：以后每次推送到 GitHub 都会自动更新网站
 
 数据库迁移会在部署脚本中自动执行，无需手动建表。
@@ -44,4 +43,4 @@ npm run deploy
 
 ## 技术栈
 
-Cloudflare Worker + D1 + R2 + Vue 3（浏览器端）。
+Cloudflare Worker + D1 + Vue 3（浏览器端）。
