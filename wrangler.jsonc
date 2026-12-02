@@ -10,7 +10,7 @@
     {
       "binding": "DB",
       "database_name": "womenlia-ledger-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "ba937d48-6ac4-486f-b5c3-4f3ed62a09bd",
       "migrations_dir": "."
     }
   ]
